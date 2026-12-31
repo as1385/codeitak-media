@@ -1,0 +1,50 @@
+{
+  "brand": "Codeitak",
+  "episode": 5,
+  "version": "v2",
+  "title": "صندوق سایتو ساده کن؛ فقط سه تا چیز ضروری بپرس (ساده کردن فرم خرید)",
+  "notes": "Fixed Vazirmatn font (embedded Base64 data URIs)",
+  "repository": "https://github.com/as1385/codeitak-media",
+  "branch": "main",
+  "updated_at": "2026-12-31T20:05:00Z",
+  "files": {
+    "video_1x_mobile": {
+      "filename": "codeitak_ep05_v2_mobile.mp4",
+      "raw_url": "https://raw.githubusercontent.com/as1385/codeitak-media/main/codeitak_ep05_v2_mobile.mp4",
+      "size_bytes": 5419376,
+      "drive_file_id": "15c8GYvv663yiwLUStTeXDTX6BLKt_uc4",
+      "mime_type": "video/mp4"
+    },
+    "video_1_3x_mobile": {
+      "filename": "codeitak_ep05_v2_1.3x_mobile.mp4",
+      "raw_url": "https://raw.githubusercontent.com/as1385/codeitak-media/main/codeitak_ep05_v2_1.3x_mobile.mp4",
+      "size_bytes": 5158392,
+      "drive_file_id": "1ON6OxMid-krxBtA0qWQ73Qp8o8pyePSh",
+      "mime_type": "video/mp4"
+    },
+    "cover_image": {
+      "filename": "codeitak_ep05_v2_cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/as1385/codeitak-media/main/codeitak_ep05_v2_cover.jpg",
+      "size_bytes": 484527,
+      "drive_file_id": "1mkskB0kpvrVZq0ro9JFyHIcKHqg71cpO",
+      "mime_type": "image/jpeg"
+    },
+    "manifest": {
+      "filename": "ep05_manifest.json",
+      "raw_url": "https://raw.githubusercontent.com/as1385/codeitak-media/main/ep05_manifest.json",
+      "mime_type": "application/json"
+    }
+  },
+  "instagram": {
+    "media_type": "REELS",
+    "caption": "مشتریت با کارت بانکی آماده خریده، ولی وقتی یه کوه فرم جلوش می‌ذاری، همون‌جا بی‌خیال می‌شه و می‌ره!\n\nاگه می‌خوای سبد خریدهای رهاشده کمتر شه، این ۳ تا رو همین امروز چک کن:\n۱. فقط نام و شماره موبایل\n۲. آدرس ساده و کوتاه\n۳. پرداخت بدون ثبت‌نام اجباری\n\nموقع خرید آنلاین، کدوم سوال اضافه بیشتر از همه اذیتت می‌کنه؟ توی کامنت بنویس.\n\n#کدیتک #طراحی_سایت #سئو #تجربه_کاربری #فروشگاه_اینترنتی #افزایش_فروش",
+    "hashtags": [
+      "#کدیتک",
+      "#طراحی_سایت",
+      "#سئو",
+      "#تجربه_کاربری",
+      "#فروشگاه_اینترنتی",
+      "#افزایش_فروش"
+    ]
+  }
+}
