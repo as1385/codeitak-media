@@ -1,0 +1,41 @@
+name: Decode Episode 5 MP4s
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'codeitak_ep05_v2_mobile.b64.txt'
+      - 'codeitak_ep05_v2_1.3x_mobile.b64.txt'
+      - '.github/workflows/decode_ep05.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Decode MP4 files from Base64
+        run: |
+          if [ -f codeitak_ep05_v2_mobile.b64.txt ]; then
+            base64 -d codeitak_ep05_v2_mobile.b64.txt > codeitak_ep05_v2_mobile.mp4
+            rm -f codeitak_ep05_v2_mobile.b64.txt
+          fi
+          if [ -f codeitak_ep05_v2_1.3x_mobile.b64.txt ]; then
+            base64 -d codeitak_ep05_v2_1.3x_mobile.b64.txt > codeitak_ep05_v2_1.3x_mobile.mp4
+            rm -f codeitak_ep05_v2_1.3x_mobile.b64.txt
+          fi
+          ls -lh codeitak_ep05_v2_*.mp4 || true
+      - name: Commit decoded MP4 files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Decode Episode 5 v2 MP4 files"
+            git push
+          else
+            echo "No changes to commit."
+          fi
